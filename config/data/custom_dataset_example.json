@@ -1,0 +1,9 @@
+{
+    "your_custom_dataset": {
+        "root": "./data/images/",
+        "annotation": "./data/annotations/train.jsonl",
+        "data_augment": false,
+        "repeat_time": 1,
+        "length": 1000
+    }
+}
